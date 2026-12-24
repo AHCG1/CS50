@@ -32,6 +32,8 @@ int main(void)
     printf("==============\n");
     negociator(sop, sup);
     printf("==============\n");
+
+    return 0;
 }
 
 int buffC(void)
@@ -91,7 +93,7 @@ int negociator(int n1, int n2)
     }
     else // Si son iguales, se considera empate.
     {
-        printf("Tie!");
+        printf("Tie!\n");
     }
 
     return 0;
